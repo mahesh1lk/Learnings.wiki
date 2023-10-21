@@ -3,4 +3,7 @@
 ![image](https://github.com/mahesh1lk/Learnings/assets/93323505/0a76d610-345b-4ad4-871c-ed3e959d90d7)
 
 ## What is Kubernetes 
-Kubernetes is a open source container orchestration tool which helps you to manage containerize applications in different deployment environments. 
+Kubernetes is a open source container orchestration tool which helps you to manage containerize applications in different deployment environments.(Cloud/Virtual/physical)
+
+Why Kubernetes?
+Due to trend from Monolith to Microservices, Increased usage of containers. So increased the demand for a proper way to managing these thousands of comtainers. 
