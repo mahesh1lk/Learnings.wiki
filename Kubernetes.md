@@ -12,3 +12,6 @@ Due to trend from Monolith to Microservices, Increased usage of containers. So i
 * High availability or No Downtime.
 * Scalability or high performance.  
 * Disaster Recovery or Back up and restore
+
+## Kubernetes Architecture
+![image](https://github.com/mahesh1lk/Learnings/assets/93323505/ff188140-fff4-441f-9722-c703e141ca29)
