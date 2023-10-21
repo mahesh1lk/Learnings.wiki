@@ -1,0 +1,1 @@
+1. iEnumerable vs iQueryable1. 
