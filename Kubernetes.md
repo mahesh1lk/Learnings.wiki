@@ -19,4 +19,7 @@ Due to trend from Monolith to Microservices, Increased usage of containers. So i
 ### Master Node
 ![image](https://github.com/mahesh1lk/Learnings/assets/93323505/3cc5c828-bde4-43cd-97e3-0a077c26786b)
 
-
+### API Server: Which is a container and entry point to the Kubernetes cluster. 
+### Controller Manager: Which is a container and Keep track of what happening in the cluster. Ex: Container status and whether its need to be restarted.
+### Scheduler: Which is a container and Scheduling workload for each node by evaluating the availability of the sever resources.
+### etcd : Current status of the Kubernetes cluster also a Backup Store.
