@@ -36,5 +36,18 @@ Master node and the other nodes communicate between them using the virtual netwo
 
 ![image](https://github.com/mahesh1lk/Learnings/assets/93323505/7dbc00b1-c0da-4c27-9e54-d0cff41fd36c)
 
-Pods are the smallest unit user can interact with in Kubernetes
+Pods are the smallest unit user can interact with in Kubernetes.
+
 Each worker nodes can have multiple pods and inside the pods can have multiple containers. Usually per application have one pod, but may have multiple containers if main application needs helper containers.
+
+Each pod has a own IP address. 
+
+If container stopped or dies in side the pod, It will automatically restarted.
+
+Pod also can die, But its automatically created. 
+
+## Service
+
+![image](https://github.com/mahesh1lk/Learnings/assets/93323505/62e9e5e0-fea3-4cab-b704-49b642ada9c5)
+
+Service is in behind each pod and maintain Permeant IP addresses for each pod and also maintaining the Load balance. So if Pod can die and re-created, Same IP address assigned to the each POD.
