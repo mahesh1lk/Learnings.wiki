@@ -16,3 +16,7 @@ Due to trend from Monolith to Microservices, Increased usage of containers. So i
 ## Kubernetes Architecture
 ![image](https://github.com/mahesh1lk/Learnings/assets/93323505/d65c6e92-7f95-4878-b30e-fb4e911aabae)
 
+### Master Node
+![image](https://github.com/mahesh1lk/Learnings/assets/93323505/3cc5c828-bde4-43cd-97e3-0a077c26786b)
+
+
