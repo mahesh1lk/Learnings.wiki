@@ -32,3 +32,9 @@ Current status of the Kubernetes cluster also a Backup Store.
 ![image](https://github.com/mahesh1lk/Learnings/assets/93323505/9c9019b1-d0ca-4f0b-ba39-e67f21442770)
 
 Master node and the other nodes communicate between them using the virtual network.
+## Pods
+
+![image](https://github.com/mahesh1lk/Learnings/assets/93323505/7dbc00b1-c0da-4c27-9e54-d0cff41fd36c)
+
+Pods are the smallest unit user can interact with in Kubernetes
+Each worker nodes can have multiple pods and inside the pods can have multiple containers. Usually per application have one pod, but may have multiple containers if main application needs helper containers.
